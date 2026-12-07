@@ -225,7 +225,7 @@ elif menu == "💬 Komentar & Sentimen":
                         
                         chat_completion = client.chat.completions.create(
                             messages=[{"role": "user", "content": prompt}],
-                            model="llama3-8b-8192", 
+                            model="llama-3.1-8b-instant", 
                         )
                         
                         hasil_ai = chat_completion.choices[0].message.content
